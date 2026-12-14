@@ -6,7 +6,7 @@
 
 # Open Source
 
-<small>Last updated 2026-12-13.</small>
+<small>Last updated 2026-12-14.</small>
 
 ## Contributions
 
@@ -2255,6 +2255,10 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 
+<li><i><a href="https://github.com/brettcannon/travelbrag/commits?author=brettcannon">brettcannon/travelbrag</a></i></li>
+
+
+
 <li><a href="https://github.com/micktwomey/pyiso8601/commits?author=brettcannon">micktwomey/pyiso8601</a></li>
 
 
@@ -2328,10 +2332,6 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 <li><i><a href="https://github.com/brettcannon/cpython-wasi-buildbot/commits?author=brettcannon">brettcannon/cpython-wasi-buildbot</a></i></li>
-
-
-
-<li><i><a href="https://github.com/brettcannon/travelbrag/commits?author=brettcannon">brettcannon/travelbrag</a></i></li>
 
 
 
