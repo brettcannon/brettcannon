@@ -1,16 +1,16 @@
 # Biographical Links
 - [FAQ about me](https://opensource.snarky.ca/About+Me/Frequently+Asked+Questions) (including links to [talks and interviews](https://opensource.snarky.ca/About+Me/Appearances))
 - [Blog](https://snarky.ca) ([latest post](https://snarky.ca/whats-missing-to-have-reproducible-builds-on-pypi/) published on 2026-08-16)
-- [Mastodon](https://mastodon.social/@brettcannon) (with 3,625 followers)
+- [Mastodon](https://mastodon.social/@brettcannon) (with 3,627 followers)
 - [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,119 followers)
 
 # Open Source
 
-<small>Last updated 2026-12-14.</small>
+<small>Last updated 2026-12-15.</small>
 
 ## Contributions
 
-I have made _some_ commit to 308 projects (some of which I started and are denoted with *italics*).
+I have made _some_ commit to 309 projects (some of which I started and are denoted with *italics*).
 
 <small>(Grouped by commit count.)</small>
 
@@ -24,6 +24,8 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 <li><a href="https://github.com/python/peps/commits?author=brettcannon">python/peps</a></li>
+
+
 
 
 
@@ -1292,6 +1294,8 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 
+
+
 </ol>
 
 </details>
@@ -1552,6 +1556,8 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 <li><a href="https://selenic.com/repo/python-hglib/log?rev=brett%40python.org">python-hglib</a></li>
+
+
 
 
 
@@ -3095,6 +3101,10 @@ I have made _some_ commit to 308 projects (some of which I started and are denot
 
 
 
+<li><a href="https://github.com/python/packaging.python.org/commits?author=brettcannon">python/packaging.python.org</a></li>
+
+
+
 <li><a href="https://foss.heptapod.net/pypy/pypy/-/commit/fde2d9745a1cbce34b90d73c359a4b9ffa2ecaa9">PyPy</a></li>
 
 
@@ -3398,7 +3408,7 @@ In that time I have become the 12th most prolific [contributor to CPython](https
 <tr>
 <td><a href="https://peps.python.org/832">832</a></td>
 <td>Virtual environment discovery</td>
-<td title="Draft">✍</td>
+<td title="Accepted">👍</td>
 <td></td>
 </tr>
 
