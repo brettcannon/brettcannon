@@ -1,12 +1,12 @@
 # Biographical Links
 - [FAQ about me](https://opensource.snarky.ca/About+Me/Frequently+Asked+Questions) (including links to [talks and interviews](https://opensource.snarky.ca/About+Me/Appearances))
 - [Blog](https://snarky.ca) ([latest post](https://snarky.ca/whats-missing-to-have-reproducible-builds-on-pypi/) published on 2026-08-16)
-- [Mastodon](https://mastodon.social/@brettcannon) (with 3,634 followers)
-- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,120 followers)
+- [Mastodon](https://mastodon.social/@brettcannon) (with 3,633 followers)
+- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,121 followers)
 
 # Open Source
 
-<small>Last updated 2026-12-17.</small>
+<small>Last updated 2026-12-18.</small>
 
 ## Contributions
 
@@ -1435,6 +1435,10 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 
+<li><i><a href="https://github.com/brettcannon/wasi-buildbot/commits?author=brettcannon">brettcannon/wasi-buildbot</a></i></li>
+
+
+
 <li><i><a href="https://github.com/brettcannon/riscv-harmony/commits?author=brettcannon">brettcannon/riscv-harmony</a></i></li>
 
 
@@ -1448,10 +1452,6 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 <li><i><a href="https://github.com/brettcannon/flatten_filenames/commits?author=brettcannon">brettcannon/flatten_filenames</a></i></li>
-
-
-
-<li><i><a href="https://github.com/brettcannon/wasi-buildbot/commits?author=brettcannon">brettcannon/wasi-buildbot</a></i></li>
 
 
 
@@ -1499,15 +1499,15 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 
+<li><a href="https://github.com/python/buildmaster-config/commits?author=brettcannon">python/buildmaster-config</a></li>
+
+
+
 <li><i><a href="https://github.com/brettcannon/defy-layout-scorer/commits?author=brettcannon">brettcannon/defy-layout-scorer</a></i></li>
 
 
 
 <li><a href="https://github.com/github/copilot-sdk/commits?author=brettcannon">github/copilot-sdk</a></li>
-
-
-
-<li><a href="https://github.com/python/buildmaster-config/commits?author=brettcannon">python/buildmaster-config</a></li>
 
 
 
