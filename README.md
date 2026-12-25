@@ -1,16 +1,16 @@
 # Biographical Links
 - [FAQ about me](https://opensource.snarky.ca/About+Me/Frequently+Asked+Questions) (including links to [talks and interviews](https://opensource.snarky.ca/About+Me/Appearances))
 - [Blog](https://snarky.ca) ([latest post](https://snarky.ca/whats-missing-to-have-reproducible-builds-on-pypi/) published on 2026-08-16)
-- [Mastodon](https://mastodon.social/@brettcannon) (with 3,633 followers)
+- [Mastodon](https://mastodon.social/@brettcannon) (with 3,635 followers)
 - [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,122 followers)
 
 # Open Source
 
-<small>Last updated 2026-12-24.</small>
+<small>Last updated 2026-12-25.</small>
 
 ## Contributions
 
-I have made _some_ commit to 309 projects (some of which I started and are denoted with *italics*).
+I have made _some_ commit to 310 projects (some of which I started and are denoted with *italics*).
 
 <small>(Grouped by commit count.)</small>
 
@@ -24,6 +24,8 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 <li><a href="https://github.com/python/peps/commits?author=brettcannon">python/peps</a></li>
+
+
 
 
 
@@ -1296,6 +1298,8 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 
+
+
 </ol>
 
 </details>
@@ -1556,6 +1560,8 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 <li><a href="https://selenic.com/repo/python-hglib/log?rev=brett%40python.org">python-hglib</a></li>
+
+
 
 
 
@@ -3102,6 +3108,10 @@ I have made _some_ commit to 309 projects (some of which I started and are denot
 
 
 <li><a href="https://github.com/python/packaging.python.org/commits?author=brettcannon">python/packaging.python.org</a></li>
+
+
+
+<li><a href="https://github.com/lustre-labs/site/commits?author=brettcannon">lustre-labs/site</a></li>
 
 
 
