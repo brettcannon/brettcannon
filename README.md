@@ -1,12 +1,12 @@
 # Biographical Links
 - [FAQ about me](https://opensource.snarky.ca/About+Me/Frequently+Asked+Questions) (including links to [talks and interviews](https://opensource.snarky.ca/About+Me/Appearances))
-- [Blog](https://snarky.ca) ([latest post](https://snarky.ca/whats-missing-to-have-reproducible-builds-on-pypi/) published on 2026-08-16)
-- [Mastodon](https://mastodon.social/@brettcannon) (with 3,637 followers)
-- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,123 followers)
+- [Blog](https://snarky.ca) ([latest post](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/) published on 2026-12-27)
+- [Mastodon](https://mastodon.social/@brettcannon) (with 3,636 followers)
+- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,124 followers)
 
 # Open Source
 
-<small>Last updated 2026-12-27.</small>
+<small>Last updated 2026-12-28.</small>
 
 ## Contributions
 
