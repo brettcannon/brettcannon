@@ -2,11 +2,11 @@
 - [FAQ about me](https://opensource.snarky.ca/About+Me/Frequently+Asked+Questions) (including links to [talks and interviews](https://opensource.snarky.ca/About+Me/Appearances))
 - [Blog](https://snarky.ca) ([latest post](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/) published on 2026-12-27)
 - [Mastodon](https://mastodon.social/@brettcannon) (with 3,639 followers)
-- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,122 followers)
+- [Bluesky](https://bsky.app/profile/snarky.ca) (with 4,123 followers)
 
 # Open Source
 
-<small>Last updated 2026-12-30.</small>
+<small>Last updated 2026-12-31.</small>
 
 ## Contributions
 
