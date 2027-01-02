@@ -6,7 +6,7 @@
 
 # Open Source
 
-<small>Last updated 2027-01-01.</small>
+<small>Last updated 2027-01-02.</small>
 
 ## Contributions
 
@@ -3159,7 +3159,7 @@ In that time I have become the 12th most prolific [contributor to CPython](https
 ### [Python Enhancement Proposals](https://peps.python.org)
 
 <details>
-<summary>I have (co-)authored 35/750 PEPs (4.7%).</summary>
+<summary>I have (co-)authored 35/751 PEPs (4.7%).</summary>
 
 (Listed from oldest to newest, although I may have become a co-author post-creation.)
 
@@ -3495,6 +3495,8 @@ In that time I have become the 12th most prolific [contributor to CPython](https
 
 <li value="26">Christian Heimes (8)</li>
 
+<li value="32">Ralf Gommers (7)</li>
+
 <li value="32">Moshe Zadka (7)</li>
 
 <li value="32">Inada Naoki (7)</li>
@@ -3505,83 +3507,81 @@ In that time I have become the 12th most prolific [contributor to CPython](https
 
 <li value="32">Benjamin Peterson (7)</li>
 
-<li value="37">Tzu-ping Chung (6)</li>
+<li value="38">Tzu-ping Chung (6)</li>
 
-<li value="37">Ralf Gommers (6)</li>
+<li value="38">Phillip J. Eby (6)</li>
 
-<li value="37">Phillip J. Eby (6)</li>
+<li value="38">Konstantin Schütze (6)</li>
 
-<li value="37">Ka-Ping Yee (6)</li>
+<li value="38">Ka-Ping Yee (6)</li>
 
-<li value="37">Jim J. Jewett (6)</li>
+<li value="38">Jim J. Jewett (6)</li>
 
-<li value="37">Emma Harper Smith (6)</li>
+<li value="38">Emma Harper Smith (6)</li>
 
-<li value="37">David Goodger (6)</li>
+<li value="38">David Goodger (6)</li>
 
-<li value="37">Daniel Holth (6)</li>
+<li value="38">Daniel Holth (6)</li>
 
-<li value="37">Collin Winter (6)</li>
+<li value="38">Collin Winter (6)</li>
 
-<li value="37">Chris Angelico (6)</li>
+<li value="38">Chris Angelico (6)</li>
 
-<li value="47">Talin (5)</li>
+<li value="48">Talin (5)</li>
 
-<li value="47">Skip Montanaro (5)</li>
+<li value="48">Skip Montanaro (5)</li>
 
-<li value="47">Savannah Ostrowski (5)</li>
+<li value="48">Savannah Ostrowski (5)</li>
 
-<li value="47">Peter Bierma (5)</li>
+<li value="48">Peter Bierma (5)</li>
 
-<li value="47">Neil Schemenauer (5)</li>
+<li value="48">Neil Schemenauer (5)</li>
 
-<li value="47">Konstantin Schütze (5)</li>
+<li value="48">Michał Górny (5)</li>
 
-<li value="47">Irit Katriel (5)</li>
+<li value="48">Jonathan Dekhtiar (5)</li>
 
-<li value="47">Ethan Furman (5)</li>
+<li value="48">Irit Katriel (5)</li>
 
-<li value="47">Eric Traut (5)</li>
+<li value="48">Ethan Furman (5)</li>
 
-<li value="47">Anthony Baxter (5)</li>
+<li value="48">Eric Traut (5)</li>
 
-<li value="57">Zac Hatfield-Dodds (4)</li>
+<li value="48">Anthony Baxter (5)</li>
 
-<li value="57">Thomas Kluyver (4)</li>
+<li value="59">Zac Hatfield-Dodds (4)</li>
 
-<li value="57">Tarek Ziadé (4)</li>
+<li value="59">Thomas Kluyver (4)</li>
 
-<li value="57">Richard Jones (4)</li>
+<li value="59">Tarek Ziadé (4)</li>
 
-<li value="57">Pradeep Kumar Srinivasan (4)</li>
+<li value="59">Richard Jones (4)</li>
 
-<li value="57">Paul Prescod (4)</li>
+<li value="59">Pradeep Kumar Srinivasan (4)</li>
 
-<li value="57">Ofek Lev (4)</li>
+<li value="59">Paul Prescod (4)</li>
 
-<li value="57">Michał Górny (4)</li>
+<li value="59">Ofek Lev (4)</li>
 
-<li value="57">Michael Sarahan (4)</li>
+<li value="59">Michael Sarahan (4)</li>
 
-<li value="57">Mariatta (4)</li>
+<li value="59">Mariatta (4)</li>
 
-<li value="57">Lysandros Nikolaou (4)</li>
+<li value="59">Lysandros Nikolaou (4)</li>
 
-<li value="57">Jukka Lehtosalo (4)</li>
+<li value="59">Jukka Lehtosalo (4)</li>
 
-<li value="57">Jonathan Dekhtiar (4)</li>
+<li value="59">Jeroen Demeyer (4)</li>
 
-<li value="57">Jeroen Demeyer (4)</li>
+<li value="59">Gregory P. Smith (4)</li>
 
-<li value="57">Gregory P. Smith (4)</li>
+<li value="59">Gregory Ewing (4)</li>
 
-<li value="57">Gregory Ewing (4)</li>
+<li value="59">Eric V. Smith (4)</li>
 
-<li value="57">Eric V. Smith (4)</li>
+<li value="59">Donghee Na (4)</li>
 
-<li value="57">Donghee Na (4)</li>
-
-<li value="57">Carl Meyer (4)</li>
+<li value="59">Carl Meyer (4)</li>
 
 <li value="76">Travis Oliphant (3)</li>
 
